@@ -1,0 +1,99 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy) blended with 5 (Luxury)",
+  "colors": {
+    "background": "#FAFAF8",
+    "surface": "#FFFFFF",
+    "primary": "#A68A6E",
+    "primary_hover": "#8C715A",
+    "text_main": "#2C2825",
+    "text_muted": "#7A736E",
+    "border": "#E6DFD3",
+    "overlay": "rgba(0, 0, 0, 0.4)"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "heading_style": "font-light tracking-tight text-text_main",
+    "body_style": "font-normal leading-relaxed text-text_muted"
+  },
+  "layout_spacing": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "grid_gap": "gap-8 md:gap-16"
+  },
+  "components": {
+    "navbar": {
+      "style": "fixed top-0 w-full z-50 transition-all duration-300",
+      "scrolled_state": "bg-white/80 backdrop-blur-md border-b border-border py-4 text-text_main",
+      "default_state": "bg-transparent py-6 text-white",
+      "links": ["Experiences", "About", "Contact"],
+      "data_testids": ["nav-container", "nav-logo", "nav-links", "nav-link-item"]
+    },
+    "hero": {
+      "style": "relative h-[90vh] w-full flex items-center justify-center bg-black",
+      "overlay": "absolute inset-0 bg-black/40 z-10",
+      "content_style": "text-center max-w-4xl mx-auto relative z-20 px-6 flex flex-col items-center gap-6",
+      "heading": "text-5xl md:text-7xl font-light tracking-tight text-white",
+      "subheading": "text-lg md:text-xl text-white/90 font-light",
+      "cta_button": "bg-[#A68A6E] hover:bg-[#8C715A] text-white px-8 py-4 rounded-sm transition-colors duration-300",
+      "data_testids": ["hero-section", "hero-heading", "hero-subheading", "hero-cta"]
+    },
+    "featured_experiences": {
+      "container_style": "grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 mt-12",
+      "card_style": "group cursor-pointer flex flex-col gap-5",
+      "image_wrapper": "overflow-hidden rounded-sm aspect-[4/5] relative w-full bg-surface",
+      "image_style": "w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105",
+      "text_container": "flex flex-col gap-2 items-start",
+      "title_style": "text-xl md:text-2xl font-light text-text_main",
+      "desc_style": "text-base text-text_muted line-clamp-2",
+      "explore_link": "text-primary flex items-center gap-2 mt-2 group-hover:text-primary_hover transition-colors",
+      "data_testids": ["experience-section", "experience-grid", "experience-card-0", "experience-card-1", "experience-card-2", "experience-explore-link"]
+    },
+    "why_choose_us": {
+      "container_style": "grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-16 mt-16",
+      "item_style": "flex flex-col items-start gap-4",
+      "icon_style": "w-10 h-10 text-[#A68A6E] stroke-[1.5]",
+      "title_style": "text-xl font-light text-text_main",
+      "desc_style": "text-base text-text_muted",
+      "data_testids": ["features-section", "feature-item-0", "feature-item-1", "feature-item-2"]
+    },
+    "footer": {
+      "style": "bg-surface border-t border-border py-16 text-center md:text-left",
+      "data_testids": ["footer-section", "footer-copyright", "footer-email", "footer-social"]
+    }
+  },
+  "images": [
+    {
+      "url": "https://images.unsplash.com/photo-1741850826374-234124a31bf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBjYW1waW5nJTIwdGVudCUyMHNhZmFyaXxlbnwwfHx8fDE3ODE3MjA2ODd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Luxury safari tent at twilight",
+      "category": "hero"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHx3aWxkbGlmZSUyMG5hdHVyZSUyMGVsZXBoYW50JTIwc2FmYXJpfGVufDB8fHx8MTc4MTcyMDY4N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Elephant walking in the savannah",
+      "category": "experience_card"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1578326626553-39f72c545b07?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxiaXJkaW5nJTIwc2FmYXJpJTIwd2lsZGxpZmV8ZW58MHx8fHwxNzgxNzIwNjg3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Herd of elephants on a dirt path",
+      "category": "experience_card"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1570463662416-7d8e39fc67e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxsZW9wYXJkJTIwdHJlZSUyMHNhZmFyaXxlbnwwfHx8fDE3ODE3MjA2OTV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Leopard sleeping in a tree",
+      "category": "experience_card"
+    }
+  ],
+  "icons_library": "lucide-react",
+  "instructions_to_main_agent": [
+    "Use pure React and Tailwind CSS. Avoid using generic card components with drop shadows.",
+    "Implement an editorial layout: generous padding (e.g., py-24, py-32), lots of negative space.",
+    "Use Google Fonts for Outfit (heading) and Manrope (body) to achieve a modern sans-serif editorial feel.",
+    "For the Featured Experiences, ensure the images are 4:5 aspect ratio and have a gentle scale-105 zoom effect on group hover. Do not use borders or backgrounds behind the card content.",
+    "Implement a transparent navbar that becomes a sticky glassmorphism header when scrolled.",
+    "Include 'lucide-react' for the 'Why Choose Us' icons (suggested: Compass, Sparkles, Leaf) using stroke width 1.5 and the primary accent color.",
+    "Add the specified `data-testid` attributes to all interactive and structural elements to allow automated UI testing.",
+    "Ensure the hero background image is wrapped with a black 40% opacity overlay so the white headline text remains legible."
+  ]
+}
